@@ -1,0 +1,38 @@
+.topbar {
+  background: #222;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 14px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  border-bottom: 1px solid #ccc;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+  h2{
+    color: #0a51ea;
+  }
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin: 10px 0;
+  padding: 0;
+
+  a {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+  }
+}
